@@ -1,6 +1,8 @@
 # Descripción de la app bajo pruebas
-Todoist es una aplicación de productividad que ayuda a las personas a organizar su vida.
-Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un lugar maravillosamente simple. Se sincroniza en todos los dispositivos y se integra con todas las aplicaciones favoritas. Para las personas que necesitan menos caos y más tranquilidad.
+
+Todoist es una aplicación multiplataforma que permite gestionar tareas de manera sencilla, ágil y visual. Una app que pese a llevar años en el mercado, sus últimas actualizaciones con mejoras en la gestión de proyectos en las cuentas Premium y Business la han convertido en un referente frente a sus competidores.
+
+Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un ambiente simple. Se sincroniza en todos los dispositivos y se integra con todas las aplicaciones favoritas. 
 
 **Página web:** https://todoist.com/
 
