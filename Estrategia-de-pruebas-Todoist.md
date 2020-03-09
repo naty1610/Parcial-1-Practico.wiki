@@ -4,7 +4,6 @@ Todoist es una aplicación multiplataforma que permite gestionar tareas de maner
 
 Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un ambiente simple. Se sincroniza en todos los dispositivos y se integra con todas las aplicaciones favoritas. 
 
-**Página web:** https://todoist.com/
 
 
 # Contexto de ejecución del proceso de pruebas
@@ -20,7 +19,8 @@ Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un 
 
 
 ## Infraestructura disponible
-Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
+Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes características:
+**PC 1**
 * Operating System: Windows 10 Pro 64-bit
 * Language: Español (Regional Setting: Español(Estados unidos))
 * System Manufacturer: Dell
@@ -28,6 +28,17 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 * Processor: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, ~2.11GHz
 * Memory: 16 GB RAM
 * Available OS Memory: 294 GB RAM
+
+**PC 2**
+
+| Característica      | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| Operating System    | Windows 10 Home 64-bit (10.0, Build 18363) (18362.19h1_release.190318-1202) |
+| System Model        | Predator PH315-51                                                           |
+| BIOS                | V1.19 (type: UEFI)                                                          |
+| Processor           | Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz (12 CPUs), ~2.2GHz                 |
+| Memory              | 16384MB RAM                                                                 |
+| Available OS Memory | 16226MB RAM                                                                 |
 
 ## Posibles herramientas a usar
 * Cypress
