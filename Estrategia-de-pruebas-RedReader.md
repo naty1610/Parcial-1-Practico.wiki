@@ -59,11 +59,13 @@ Dado que la aplicación es de tipo Android y se cuenta con el archivo .apk tanto
 ![Android Studio](https://github.com/naty1610/Parcial-1-Practico/wiki/imagenes/herramientas/android_studio.png)
 
 # Objetivos del proceso de pruebas.
-Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda RedReader. 
+Dado que el objetivo de la actividad es encontrar defectos inyectados en una versión de la aplicación, el enfoque de las pruebas será funcional y en detección de defectos.
 
 
 # Funcionalidades a probar
-Para la aplicación móvil RedReader se identifican los siguientes grupos de características que deben ser probados:
+No se conoce de antemano las funcionalidades que fueron modificadas y haciendo un primer vistazo de pruebas exploratorias se detecta que la aplicación es bastante grande, por lo que se opta por realizar dos caminos:
+1. Dado que se tienen los dos archivos .apk se usará una característica de Android Studio que permite comparar dos de estos archivos y hacer una diferencia entre ambos, esto con el objetivo de detectar cambios en las dos versiones.
+2. Dado que de antemano no se conocen las funcionalidades que fueron modificadas, se opta para ejecutar las pruebas mediante monkeys crash-based y encontrar la mayor cantidad de defectos posibles
 ###
 
 
