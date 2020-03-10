@@ -30,13 +30,16 @@ Algunas de las características mencionadas en su [página](https://play.google.
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes características:
-* Operating System: Windows 10 Pro 64-bit
-* Language: Español (Regional Setting: Español(Estados unidos))
-* System Manufacturer: Dell
-* System Model: Latitude 7490
-* Processor: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, ~2.11GHz
-* Memory: 16 GB RAM
-* Available OS Memory: 294 GB RAM
+
+**PC 1**
+| Característica      | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| Operating System    |  Windows  10 Pro 64-bit (10.0, Build 17763) (17763.rs5_release.180914-1434) |
+| System Model        |  Latitude 7490                                                              |
+| BIOS                |  1.5.1 (type  UEFI)                                                         |
+| Processor           |  Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz (8 CPUs), ~2.1GHz                 |
+| Memory              |  16384MB RAM                                                                |
+| Available OS Memory |  16264MB RAM                                                                |
 
 **PC 2**
 
