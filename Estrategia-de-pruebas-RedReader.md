@@ -65,7 +65,7 @@ Dado que el objetivo de la actividad es encontrar defectos inyectados en una ver
 # Funcionalidades a probar
 No se conoce de antemano las funcionalidades que fueron modificadas y haciendo un primer vistazo de pruebas exploratorias se detecta que la aplicación es bastante grande, por lo que se opta por realizar dos caminos:
 1. Dado que se tienen los dos archivos .apk se usará una característica de Android Studio que permite comparar dos de estos archivos y hacer una diferencia entre ambos, esto con el objetivo de detectar cambios en las dos versiones.
-2. Dado que de antemano no se conocen las funcionalidades que fueron modificadas, se opta para ejecutar las pruebas mediante monkeys crash-based y encontrar la mayor cantidad de defectos posibles
+2. Dado que de antemano no se conocen las funcionalidades que fueron modificadas, se opta para ejecutar las pruebas mediante monkeys crash-based y encontrar la mayor cantidad de defectos posibles lanzando los monkeys sobre el sistema completo.
 ###
 
 
