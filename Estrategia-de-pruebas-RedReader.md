@@ -1,5 +1,6 @@
-# Descripción de la app bajo pruebas
+# Descripción de la app bajo pruebas: RedReader
 
+RedReader es una aplicación móvil que funciona como un cliente no oficial de reddit. Es una aplicación de código abierto y el repositorio oficial se puede encontrar en esta [ruta](https://github.com/QuantumBadger/RedReader). Para esta estrategia de pruebas se probará su versión para el sistema operativo Android.
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
