@@ -1,5 +1,18 @@
-# Descripción de la app bajo pruebas
+# Descripción de la app bajo pruebas: RedReader
 
+RedReader es una aplicación móvil que funciona como un cliente no oficial de reddit. Es una aplicación de código abierto y el repositorio oficial se puede encontrar en esta [ruta](https://github.com/QuantumBadger/RedReader). Para esta estrategia de pruebas se probará su versión para el sistema operativo Android.
+Algunas de las características mencionadas en su [página](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader) de playstore son:
+- Gratis y de código abierto - (sin anuncios / seguimiento)
+- Deslice las publicaciones y comentarios hacia la izquierda y hacia la derecha para realizar acciones personalizables, como votar, guardar o esconder.
+- Administración avanzada de caché: almacena automáticamente versiones anteriores de publicaciones y comentarios
+- Soporte para múltiples cuentas
+- Modo tableta de dos columnas (se puede usar en su teléfono, si es lo suficientemente grande)
+- Preinstalación de imagen (opcional: siempre, nunca o solo Wi-Fi)
+- Construido en el visor de imágenes y reproductor de GIF.
+- Soporte para álbumes imgur y archivos gifv.
+- Compresión.
+- Modo nocturno (es decir, un tema oscuro)
+- Traducciones para algunos idiomas.
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
@@ -8,20 +21,25 @@
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 1                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
-
+|Pruebas exploratorias de la aplicación para entender funcionamiento |0.5
+| Montaje de la aplicaciones en los emuladores de Android Studio                                       | 0.5                        |
+| Configuraciones de Monkeys en Android Studio para ejecutar las pruebas                                           | 1                      |
+| Ejecución paralela de Monkeys sobre la aplicación modificada                         | 5                        
+| Documentación de escenarios con los que se encontraron fallos|1
+|**Total** | **8**
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes características:
-* Operating System: Windows 10 Pro 64-bit
-* Language: Español (Regional Setting: Español(Estados unidos))
-* System Manufacturer: Dell
-* System Model: Latitude 7490
-* Processor: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, ~2.11GHz
-* Memory: 16 GB RAM
-* Available OS Memory: 294 GB RAM
+
+**PC 1**
+| Característica      | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| Operating System    |  Windows  10 Pro 64-bit (10.0, Build 17763) (17763.rs5_release.180914-1434) |
+| System Model        |  Latitude 7490                                                              |
+| BIOS                |  1.5.1 (type  UEFI)                                                         |
+| Processor           |  Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz (8 CPUs), ~2.1GHz                 |
+| Memory              |  16384MB RAM                                                                |
+| Available OS Memory |  16264MB RAM                                                                |
 
 **PC 2**
 
