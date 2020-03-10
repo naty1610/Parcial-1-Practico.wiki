@@ -1,7 +1,7 @@
 # Descripción de la app bajo pruebas: RedReader
 
 RedReader es una aplicación móvil que funciona como un cliente no oficial de reddit. Es una aplicación de código abierto y el repositorio oficial se puede encontrar en esta [ruta](https://github.com/QuantumBadger/RedReader). Para esta estrategia de pruebas se probará su versión para el sistema operativo Android.
-Algunas de las características mencionadas en su [página](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader)de playstore son:
+Algunas de las características mencionadas en su [página](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader) de playstore son:
 - Gratis y de código abierto - (sin anuncios / seguimiento)
 - Deslice las publicaciones y comentarios hacia la izquierda y hacia la derecha para realizar acciones personalizables, como votar, guardar o esconder.
 - Administración avanzada de caché: almacena automáticamente versiones anteriores de publicaciones y comentarios
@@ -21,10 +21,12 @@ Algunas de las características mencionadas en su [página](https://play.google.
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 1                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
-
+|Pruebas exploratorias de la aplicación para entender funcionamiento |0.5
+| Montaje de la aplicaciones en los emuladores de Android Studio                                       | 0.5                        |
+| Configuraciones de Monkeys en Android Studio para ejecutar las pruebas                                           | 1                      |
+| Ejecución paralela de Monkeys sobre la aplicación modificada                         | 5                        
+| Documentación de escenarios con los que se encontraron fallos|1
+|**Total** | **8**
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes características:
