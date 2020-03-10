@@ -54,7 +54,9 @@ Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes ca
 
 
 ## Posibles herramientas a usar
-* 
+Dado que la aplicación es de tipo Android y se cuenta con el archivo .apk tanto de su versión estable como de la versión modificada con errores, se usará la herramienta Android Studio en su versión:
+
+![Android Studio](https://github.com/naty1610/Parcial-1-Practico/wiki/imagenes/herramientas/android_studio.png)
 
 # Objetivos del proceso de pruebas.
 Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda RedReader. 
