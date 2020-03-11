@@ -14,7 +14,7 @@ Se pueden observar grandes diferencias de tamaño en los archivos classes.dex y 
 
 [[imagenes/herramientas/apk_analizer_02.png]]
 
-Primero analizamos que a nivel visual, la pantalla de preferencias/about tiene una diferencia de tamaño de 44 Bytes y al analizarla encontramos lo siguiente:
+Primero analizamos la pantalla de preferencias/about que tiene una diferencia de tamaño de 44 Bytes y al abrirla encontramos lo siguiente:
 Parecieran ser iguales salvo por el orden de los botones "License" y "Novedades":
 
 [[imagenes/herramientas/apk_analizer_03.png]]
