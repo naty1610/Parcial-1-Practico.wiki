@@ -7,8 +7,12 @@ Al abrir los dos archivos puede verse el contenido de cada apk
 [[imagenes/herramientas/apk_analizer.png]]
 
 A simple vista parece que los dos archivos son iguales, pero usando la característica de "compare with previous app" se pueden encontrar algunas diferencias:
-
 [[imagenes/herramientas/apk_analizer_01.png]]
+
+Se pueden observar grandes diferencias de tamaño en los archivos classes.dex y resources.arsc y en el archivo res/xml/prefs_about.xml
+[[imagenes/herramientas/apk_analizer_02.png]]
+
+Primero analizamos que a nivel visual la pantalla de preferencias/about tiene una diferencia y al analizarla encontramos lo siguiente:
 
 ### 2. Ejecución de pruebas aleatorias usando monkeys
 
