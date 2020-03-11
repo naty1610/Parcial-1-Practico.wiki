@@ -46,18 +46,22 @@ Para la ejecución de monkeys sobre la aplicación se tienen en cuenta las sigui
 
 4. Pasos para ejecutar los monkeys en la aplicación:
 
-Si la aplicación se encuentra instalada, desinstalar con este comando:
+    * Si la aplicación se encuentra instalada, desinstalar con este comando:
+    
+        ` adb uninstall org.quantumbadger.redreader`
 
- ` adb uninstall org.quantumbadger.redreader`
+    * Instalar la aplicación con el siguiente comando:
 
-Instalar la aplicación con el siguiente comando:
+        `adb install RedReader-modificada.apk`
 
-`adb install RedReader-modificada.apk`
+    * Anclar la aplicación 
 
-Anclar la aplicación 
+    * Ejecutar el comando:
 
-Ejecutar el comando:
+         `adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 1000000`
 
-`adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 1000000`
+    * Documentar debidamente el defecto encontrado
+
+5. El reporte con los defectos encontrados puede ser visto en [esta página](https://github.com/naty1610/Parcial-1-Practico/wiki/Reporte-de-hallazgos-RedReader) 
 
 
