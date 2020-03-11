@@ -6,5 +6,9 @@ Usando la característica que nos brinda Andoird Studio llamada [apk-analyzer](h
 Al abrir los dos archivos puede verse el contenido de cada apk 
 [[imagenes/herramientas/apk_analizer.png]]
 
+A simple vista parece que los dos archivos son iguales, pero usando la característica de "compare with previous app" se pueden encontrar algunas diferencias:
+
+[[imagenes/herramientas/apk_analizer_01.png]]
+
 ### 2. Ejecución de pruebas aleatorias usando monkeys
 
