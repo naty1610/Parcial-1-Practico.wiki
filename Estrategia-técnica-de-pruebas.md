@@ -29,7 +29,7 @@ De los demás archivos que estaban diferentes, pudimos observar lo siguiente:
 
 [[imagenes/herramientas/apk_analizer_05.png]]
 
-Se puede ver que la diferencia radica en que en la versión modificada tiene menos métodos y como de antemano sabemos que son defectos inyectados es posible que sean debido a fragmentos de código que faltan por lo que al ejecutar las pruebas con monkeys esperamos encontrar excepciones relacionadas con esa carencia de código.
+Se puede ver que la diferencia radica en que en la versión modificada tiene menos métodos y como de antemano sabemos que son defectos inyectados es posible que sean debido a fragmentos de código que faltan, por lo que al ejecutar las pruebas con monkeys esperamos encontrar excepciones relacionadas con esa carencia de código.
 
 ### 2. Ejecución de pruebas aleatorias usando monkeys
 
