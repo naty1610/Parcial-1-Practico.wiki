@@ -10,7 +10,10 @@ A simple vista parece que los dos archivos son iguales, pero usando la caracter�
 
 [[imagenes/herramientas/apk_analizer_01.png]]
 
-Se pueden observar grandes diferencias de tamaño en los archivos classes.dex y resources.arsc y en el archivo res/xml/prefs_about.xml
+Se pueden observar grandes diferencias de tamaño en los archivos 
+* classes.dex
+* resources.arsc
+* res/xml/prefs_about.xml
 
 [[imagenes/herramientas/apk_analizer_02.png]]
 
