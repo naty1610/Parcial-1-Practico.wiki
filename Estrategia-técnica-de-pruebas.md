@@ -38,8 +38,26 @@ Se puede ver que la diferencia radica en que en la versión modificada tiene men
 
 Para la ejecución de monkeys sobre la aplicación se tienen en cuenta las siguientes consideraciones
 
-1. Con el fin de poder reportar los defectos encontrados de manera detallada, se configura el monkey para que cuando encuentre un error en la aplicación se detenga inmediatamente.
+1. Con el fin de poder reportar los defectos encontrados de manera detallada, se configura el monkey para que cuando encuentre un error en la aplicación se detenga inmediatamente y así poder documentar mediante la semilla los pasos seguidos que dieron con el error encontrado.
 
-2. Dado que con todos los eventos aleatorios que se ejecutan la aplicación queda completamente desconfigurada, esta será desinstalada y posteriormente instalada de nuevo con el fin de encontrar la aplicación en un mismo estado al iniciar los monkeys
+2. Dado que con todos los eventos aleatorios que se ejecutan la aplicación queda completamente desconfigurada, esta será desinstalada y posteriormente instalada de nuevo con el fin de encontrar la aplicación en un mismo estado siempre que se inicien los monkeys.
 
-3. Dado que los monkeys ejecutan eventos de todo tipo, incluso acciones que se escapan del alcance de la aplicación como bajar la barra de estado y activar/desactivar wifi o poner el modo ahorro energía, se configurará la aplicación en modo anclaje para que el monkey no pueda salirse de ella. La idea es encontrar la mayor cantidad de defectos en este modo que sean propios de la aplicación y luego quitar el modo anclaje 
+3. Dado que los monkeys ejecutan eventos de todo tipo, incluso acciones que se escapan del alcance de la aplicación como bajar la barra de estado y activar/desactivar wifi o poner el modo ahorro energía, se configurará la aplicación en **modo anclaje** para que el monkey no pueda salirse de ella. La idea es encontrar la mayor cantidad de defectos en este modo que sean propios de la aplicación y luego quitar el modo anclaje y lanzar nuevamente monkeys para ver qué otros tipos de defectos se puedan encontrar.
+
+4. Pasos para ejecutar los monkeys en la aplicación:
+
+Si la aplicación se encuentra instalada, desinstalar con este comando:
+
+ ` adb uninstall org.quantumbadger.redreader`
+
+Instalar la aplicación con el siguiente comando:
+
+`adb install RedReader-modificada.apk`
+
+Anclar la aplicación 
+
+Ejecutar el comando:
+
+`adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 1000000`
+
+
