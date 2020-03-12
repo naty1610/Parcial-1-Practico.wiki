@@ -19,28 +19,47 @@
 `adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
 
 La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
-## Defecto # 1
+## Defecto # 2
+
 * **Evidencia**:
+
 [[imagenes/defectos/defecto_02.png]]
+
+**Mensaje de error:** 
+
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.CommentListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.App
+CompatActivity.getIntent()' on a null object reference`
+
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584068387647
-## Defecto # 2
+## Defecto # 3
 * **Evidencia**:
 [[imagenes/defectos/defecto_04.png]]
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584051903160
-## Defecto # 3
+## Defecto # 4
 * **Evidencia**:
 [[imagenes/defectos/defecto_05.png]]
 
 **Mensaje de error:** 
 
-`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.Pos`
-`tListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.PostListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
 pp.AppCompatActivity.getIntent()`
+
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584042728022
-## Defecto # 4
+## Defecto # 5
+* **Evidencia**:
+[[imagenes/defectos/defecto_06.png]]
+
+**Mensaje de error:** 
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference`
+
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584065709848
+
 
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
