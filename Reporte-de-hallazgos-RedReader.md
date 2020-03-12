@@ -10,7 +10,11 @@
 1. Ingresar a Novedades
 
 # Defectos encontrados usando monkeys con la aplicación anclada
-* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado de la aplicación siempre es el mismo. Además de tener la aplicación anclada.
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa el comando:
+
+`adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
+
+La bandera esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
 ## Defecto # 1
 * **Evidencia**:
 [[imagenes/defectos/defecto_02.png]]
