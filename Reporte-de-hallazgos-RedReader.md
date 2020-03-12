@@ -30,6 +30,16 @@ Ejecutar monkeys con la semilla: 1584068387647
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584051903160
 ## Defecto # 3
+* **Evidencia**:
+[[imagenes/defectos/defecto_05.png]]
+
+**Mensaje de error:** 
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.Pos`
+`tListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
+pp.AppCompatActivity.getIntent()`
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584042728022
 ## Defecto # 4
 
 # Defectos encontrados con la aplicación desanclada
