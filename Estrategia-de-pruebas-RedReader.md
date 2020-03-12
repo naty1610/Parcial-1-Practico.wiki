@@ -68,6 +68,6 @@ No se conoce de antemano las funcionalidades que fueron modificadas y haciendo u
 2. Dado que de antemano no se conocen las funcionalidades que fueron modificadas, se opta para ejecutar las pruebas mediante monkeys crash-based y encontrar la mayor cantidad de defectos posibles lanzando los monkeys sobre el sistema completo.
 
 # Niveles y tipos de pruebas
-Como lo mencionamos anteriormente se realizarán pruebas de sistema de tipo aleatorias usando la herramienta monkeys integrada en Android Studio, un plan más detallado puede ser visto en la página [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Plan-de-pruebas-RedReader) 
+Como lo mencionamos anteriormente se realizarán **pruebas de sistema** de **tipo aleatorias** usando la herramienta monkeys integrada en Android Studio, aunque también se realizará un análisis y comparación estático a los dos archivos .apk para tratar de encontrar diferencias que puedan dar con pasos concretos para encontrar algún defecto. Un plan más detallado puede ser visto en la página [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas) 
 
 
