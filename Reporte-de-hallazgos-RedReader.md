@@ -1,6 +1,6 @@
 # Defectos encontrados con pruebas exploratorias
-## Defecto # 1
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk.
+## Defecto # 1
 * **Evidencia**:
 [[imagenes/defectos/defecto_03.png]]
 * **Pasos para reproducirlo:** 
@@ -10,7 +10,7 @@
 1. Ingresar a Novedades
 
 # Defectos encontrados usando monkeys con la aplicación anclada
-
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado de la aplicación siempre es el mismo. Además de tener la aplicación anclada.
 ## Defecto # 1
 ## Defecto # 2
 ## Defecto # 3
