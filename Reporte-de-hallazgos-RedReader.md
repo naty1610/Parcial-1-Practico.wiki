@@ -60,6 +60,16 @@ Ejecutar monkeys con la semilla: 1584042728022
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584065709848
 
+## Defecto # 6
+* **Evidencia**:
+[[imagenes/defectos/defecto_07.png]]
+
+**Mensaje de error:** 
+
+`java.lang.SecurityException: Injecting to another application requires INJECT_EVENTS permission`
+
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584193443554
 
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
