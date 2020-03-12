@@ -3,6 +3,20 @@
 ## Defecto # 1
 * **Evidencia**:
 [[imagenes/defectos/defecto_03.png]]
+
+
+* **Mensaje de error**
+
+`java.lang.ArithmeticException: divide by zero
+//      at org.quantumbadger.redreader.settings.SettingsFragment$3.onPreferenceClick(SettingsFragment.java:172)
+//      at android.preference.Preference.performClick(Preference.java:1165)
+//      at android.preference.PreferenceScreen.onItemClick(PreferenceScreen.java:260)
+//      at android.widget.AdapterView.performItemClick(AdapterView.java:330)
+//      at android.widget.AbsListView.performItemClick(AbsListView.java:1190)
+etc...
+`
+
+
 * **Pasos para reproducirlo:** 
 1. Ingresar al settings
 1. Ingresar a preferencias
