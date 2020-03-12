@@ -21,6 +21,10 @@ La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del si
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 2
+* **Evidencia**:
+[[imagenes/defectos/defecto_04.png]]
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584051903160
 ## Defecto # 3
 ## Defecto # 4
 
