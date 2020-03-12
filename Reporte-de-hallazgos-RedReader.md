@@ -14,7 +14,7 @@
 
 `adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
 
-La bandera esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
+La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
 ## Defecto # 1
 * **Evidencia**:
 [[imagenes/defectos/defecto_02.png]]
