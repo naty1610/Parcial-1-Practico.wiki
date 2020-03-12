@@ -20,10 +20,14 @@
 
 La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
 ## Defecto # 1
+
 * **Evidencia**:
+
 [[imagenes/defectos/defecto_02.png]]
 
 **Mensaje de error:** 
+
+
 `java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.CommentListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.App
 CompatActivity.getIntent()' on a null object reference`
 
