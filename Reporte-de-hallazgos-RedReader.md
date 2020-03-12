@@ -22,6 +22,11 @@ La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del si
 ## Defecto # 1
 * **Evidencia**:
 [[imagenes/defectos/defecto_02.png]]
+
+**Mensaje de error:** 
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.CommentListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.App
+CompatActivity.getIntent()' on a null object reference`
+
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 2
@@ -35,9 +40,9 @@ Ejecutar monkeys con la semilla: 1584051903160
 
 **Mensaje de error:** 
 
-`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.Pos`
-`tListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.PostListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
 pp.AppCompatActivity.getIntent()`
+
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584042728022
 ## Defecto # 4
