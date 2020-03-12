@@ -10,7 +10,11 @@
 1. Ingresar a Novedades
 
 # Defectos encontrados usando monkeys con la aplicación anclada
-* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa el comando:
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa la secuencia de comandos:
+
+`adb uninstall org.quantumbadger.redreader`
+
+`adb install RedReader-modificada.apk`
 
 `adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
 
@@ -21,7 +25,21 @@ La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del si
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 2
+* **Evidencia**:
+[[imagenes/defectos/defecto_04.png]]
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584051903160
 ## Defecto # 3
+* **Evidencia**:
+[[imagenes/defectos/defecto_05.png]]
+
+**Mensaje de error:** 
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.Pos`
+`tListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
+pp.AppCompatActivity.getIntent()`
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584042728022
 ## Defecto # 4
 
 # Defectos encontrados con la aplicación desanclada
