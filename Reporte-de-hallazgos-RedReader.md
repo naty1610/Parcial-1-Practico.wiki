@@ -12,6 +12,10 @@
 # Defectos encontrados usando monkeys con la aplicación anclada
 * **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado de la aplicación siempre es el mismo. Además de tener la aplicación anclada.
 ## Defecto # 1
+* **Evidencia**:
+[[imagenes/defectos/defecto_02.png]]
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 2
 ## Defecto # 3
 ## Defecto # 4
