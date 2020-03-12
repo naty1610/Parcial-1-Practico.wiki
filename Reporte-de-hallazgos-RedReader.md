@@ -25,7 +25,7 @@ La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del si
 
 [[imagenes/defectos/defecto_02.png]]
 
-**Mensaje de error:** 
+* **Mensaje de error:** 
 
 
 `java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.CommentListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.App
@@ -42,7 +42,7 @@ Ejecutar monkeys con la semilla: 1584051903160
 * **Evidencia**:
 [[imagenes/defectos/defecto_05.png]]
 
-**Mensaje de error:** 
+* **Mensaje de error:** 
 
 `java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.PostListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
 pp.AppCompatActivity.getIntent()`
@@ -53,7 +53,7 @@ Ejecutar monkeys con la semilla: 1584042728022
 * **Evidencia**:
 [[imagenes/defectos/defecto_06.png]]
 
-**Mensaje de error:** 
+* **Mensaje de error:** 
 
 `java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference`
 
@@ -64,7 +64,7 @@ Ejecutar monkeys con la semilla: 1584065709848
 * **Evidencia**:
 [[imagenes/defectos/defecto_07.png]]
 
-**Mensaje de error:** 
+* **Mensaje de error:** 
 
 `java.lang.SecurityException: Injecting to another application requires INJECT_EVENTS permission`
 
