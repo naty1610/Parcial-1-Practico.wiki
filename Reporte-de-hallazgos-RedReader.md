@@ -1,17 +1,28 @@
-# Defectos encontrados con la aplicación anclada
-## Defecto # 1
+# Defectos encontrados con pruebas exploratorias
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk.
+## Defecto # 1
 * **Evidencia**:
-[[imagenes/defectos/defecto_02.png]]
+[[imagenes/defectos/defecto_03.png]]
 * **Pasos para reproducirlo:** 
 1. Ingresar al settings
 1. Ingresar a preferencias
 1. Ingresar a la opción Acerca de
 1. Ingresar a Novedades
+
+# Defectos encontrados usando monkeys con la aplicación anclada
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa el comando:
+
+`adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
+
+La bandera `--pct-syskeys 0` esa para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
+## Defecto # 1
+* **Evidencia**:
+[[imagenes/defectos/defecto_02.png]]
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 2
 ## Defecto # 3
 ## Defecto # 4
-## Defecto # 5
 
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
