@@ -10,7 +10,11 @@
 1. Ingresar a Novedades
 
 # Defectos encontrados usando monkeys con la aplicación anclada
-* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa el comando:
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa la secuencia de comandos:
+
+`adb uninstall org.quantumbadger.redreader`
+
+`adb install RedReader-modificada.apk`
 
 `adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
 
