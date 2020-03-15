@@ -8,6 +8,19 @@
 
 [[imagenes/defectos/diferencia_string1_movil.jpg]]
 
+Como se observa en las anteriores imágenes, al ingresar a la aplicación nos aparece el siguiente mensaje:
+
+> You are not currently logged in. You can access the account list by selecting **MISO4208** from the menu.
+
+Es evidente que MISO4208 no pertenece al mensaje original de la aplicación.
+
+## Diferencia # 2
+* **Evidencia**:
+
+[[imagenes/defectos/diferencia_string2.jpg]]
+
+
+
 # Defectos encontrados con pruebas exploratorias y análisis estático
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk (se explica en mejor detalle en el [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas#1-comparar-los-dos-archivos-apk)).
 ## Defecto # 1
