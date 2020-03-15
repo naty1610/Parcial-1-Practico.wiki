@@ -13,9 +13,17 @@ Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 1                      |
+| Probar todas las distintas características de la aplicación                                       | 0.5                        |
+| Seleccionar características "core" que serán probadas                                             | 0.5                      |
 | Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+
+| Actividad                                                                                         | Tiempo invertido (horas) |
+|---------------------------------------------------------------------------------------------------|--------------------------|
+|Pruebas exploratorias de la aplicación para entender funcionamiento |0.5
+| Probar todas las distintas características de la aplicación                                      | 0.5                        |
+| Desarrollo de los escenarios de pruebas en Cypress                        | 6                        
+| Documentación de escenarios que se desarrollaron|1
+|**Total** | **8**
 
 
 ## Infraestructura disponible
@@ -44,6 +52,7 @@ Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes ca
 
 ## Posibles herramientas a usar
 * Cypress
+* Google Chrome versión 80
 
 # Objetivos del proceso de pruebas.
 Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
