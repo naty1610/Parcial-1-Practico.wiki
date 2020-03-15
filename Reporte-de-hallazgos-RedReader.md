@@ -94,6 +94,30 @@ Ejecutar monkeys con la semilla: 1584068387647
 ## Defecto # 3
 * **Evidencia**:
 [[imagenes/defectos/defecto_04.png]]
+
+* **Mensaje de error:** 
+
+`java.lang.RuntimeException: Failure delivering result ResultInfo{who=@android:requestPermissions:, request=1, result=0, data=null} to activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.ImageViewActivity}: java.lang.RuntimeException: Une
+xpected permission result
+//      at android.app.ActivityThread.deliverResults(ActivityThread.java:4845)
+//      at android.app.ActivityThread.handleSendResult(ActivityThread.java:4886)
+//      at android.app.servertransaction.ActivityResultItem.execute(ActivityResultItem.java:51)
+//      at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+//      at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+//      at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2016)
+//      at android.os.Handler.dispatchMessage(Handler.java:107)
+//      at android.os.Looper.loop(Looper.java:214)
+//      at android.app.ActivityThread.main(ActivityThread.java:7356)
+//      at java.lang.reflect.Method.invoke(Native Method)
+//      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+//      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+// Caused by: java.lang.RuntimeException: Unexpected permission result
+//      at org.quantumbadger.redreader.activities.BaseActivity.onRequestPermissionsResult(BaseActivity.java:277)
+//      at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:8264)
+//      at android.app.Activity.dispatchActivityResult(Activity.java:8114)
+//      at android.app.ActivityThread.deliverResults(ActivityThread.java:4838)
+//      ... 11 more
+`
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584051903160
 ## Defecto # 4
