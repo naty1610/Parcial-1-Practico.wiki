@@ -1,3 +1,13 @@
+# Diferencias encontradas con pruebas exploratorias y análisis estático
+* **Método**: mediante el análisis estático del código en el archivo resources.arsc se encontraron las siguientes diferencias en los strings:
+
+## Diferencia # 1
+* **Evidencia**:
+
+[[imagenes/defectos/diferencia_string1.png]]
+
+[[imagenes/defectos/diferencia_string1_movil.png]]
+
 # Defectos encontrados con pruebas exploratorias y análisis estático
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk (se explica en mejor detalle en el [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas#1-comparar-los-dos-archivos-apk)).
 ## Defecto # 1
