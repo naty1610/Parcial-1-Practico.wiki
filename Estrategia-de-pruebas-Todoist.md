@@ -49,10 +49,10 @@ Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes ca
 * Google Chrome versión 80
 
 # Objetivos del proceso de pruebas.
-Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
-Se realizarán pruebas exploratorias con el fin de encontrar las características cores de Todoist.
-Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda Todoist. 
-Se realizarán pruebas E2E con Cypress
+* Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
+* Se realizarán pruebas exploratorias con el fin de encontrar las características cores de Todoist.
+* Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda Todoist. 
+* Se realizarán pruebas E2E con Cypress
 
 # Funcionalidades a probar
 Para la aplicación web Todoist se identifican los siguientes grupos de características que deben ser probados:
