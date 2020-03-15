@@ -135,5 +135,26 @@ Ejecutar monkeys con la semilla: 1584193443554
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584340206551
 
+
+## Defecto # 8
+* **Evidencia**:
+[[imagenes/defectos/defecto_09.png]]
+
+* **Mensaje de error:** 
+
+`java.lang.RuntimeException: Tor not correctly enabled after preference change
+//      at org.quantumbadger.redreader.settings.SettingsFragment$5$1.run(SettingsFragment.java:200)
+//      at android.os.Handler.handleCallback(Handler.java:883)
+//      at android.os.Handler.dispatchMessage(Handler.java:100)
+//      at android.os.Looper.loop(Looper.java:214)
+//      at android.app.ActivityThread.main(ActivityThread.java:7356)
+//      at java.lang.reflect.Method.invoke(Native Method)
+//      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+//      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+//
+    // Injection Failed`
+
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584379907760
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
