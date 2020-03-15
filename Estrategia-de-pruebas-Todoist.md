@@ -72,7 +72,7 @@ Para la aplicación web Todoist se identifican los siguientes grupos de caracter
 
 * Buscar tareas
 
-[[imagenes/todoist/search_task.jpg]]
+[[imagenes/todoist/search_task.png]]
 
 * Editar una tarea
 
