@@ -54,6 +54,25 @@ Se realizarán pruebas E2E con Cypress
 # Funcionalidades a probar
 Para la aplicación web Todoist se identifican los siguientes grupos de características que deben ser probados:
 ### 1. Cuenta Usuario:
+* Login
+*  Logout
+
+### 2. Tareas:
+* Crear una tarea
+* Buscar tareas
+* Editar una tarea
+* Colocar una tarea en estado Done
+
+### 3. Proyectos:
+* Crear un proyecto
+* Ordenar tareas en un proyecto
+
+### 4. Inbox:
+* Ir a Inbox
+
+### 5. Próximos 7 días:
+* Ir a Próximos 7 días
+
 
 # Niveles y tipos de pruebas
 Como lo mencionamos anteriormente se realizarán pruebas de sistema de tipo E2E usando la herramienta cypress.
