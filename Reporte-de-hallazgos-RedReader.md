@@ -85,5 +85,16 @@ Ejecutar monkeys con la semilla: 1584065709848
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584193443554
 
+## Defecto # 7
+* **Evidencia**:
+[[imagenes/defectos/defecto_08.jpg]]
+
+* **Mensaje de error:** 
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}`
+
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584340206551
+
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
