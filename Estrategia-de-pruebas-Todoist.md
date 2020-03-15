@@ -13,16 +13,10 @@ Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Probar todas las distintas características de la aplicación                                       | 0.5                        |
-| Seleccionar características "core" que serán probadas                                             | 0.5                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
-
-| Actividad                                                                                         | Tiempo invertido (horas) |
-|---------------------------------------------------------------------------------------------------|--------------------------|
 |Pruebas exploratorias de la aplicación para entender funcionamiento |0.5
-| Probar todas las distintas características de la aplicación                                      | 0.5                        |
+| Seleccionar características "core" que serán probadas                                      | 0.5                        |
 | Desarrollo de los escenarios de pruebas en Cypress                        | 6                        
-| Documentación de escenarios que se desarrollaron|1
+| Documentación en la wiki de las características "core" que serán probadas|1
 |**Total** | **8**
 
 
