@@ -1,6 +1,6 @@
 Para realizar las pruebas a la aplicación se usará el enfoque:
 
-**1.  Ejecución de pruebas E2E usando cypress**
+**1.  Ejecución de pruebas E2E usando Cypress**
 
 Con el fin de poder hacer proceso de regresión a la aplicación se tomarán screenshots a cada escenario propuesto para realizar las pruebas. 
 
