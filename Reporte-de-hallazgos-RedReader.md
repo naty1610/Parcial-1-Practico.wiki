@@ -260,5 +260,18 @@ RedditSubreddit.getCanonicalName()' on a null object reference
 
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584484524209
+
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
+* **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Para estas pruebas no se ancla la aplicación , por lo que el monkey puede bajar la barra de status y cambiar cosas como el wifi, activar modo avion, quitar los datos, etc. Se usa la secuencia de comandos:
+
+`adb uninstall org.quantumbadger.redreader`
+
+`adb install RedReader-modificada.apk`
+
+`adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 10000`
+
+La bandera `--pct-syskeys 0` es para garantizar que no se lancen eventos del sistema como subir o bajar volumen.
+
+## Hallazgos
+Durante estas pruebas se encuentran los mismos defectos reportadas en el apartado anterior, no se logró identificar nuevos errores
