@@ -113,7 +113,24 @@ Ejecutar monkeys con la semilla: 1584193443554
 
 * **Mensaje de error:** 
 
-`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}`
+`// java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference
+//      at android.app.ActivityThread.performResumeActivity(ActivityThread.java:3645)
+//      at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:3685)
+//      at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1643)
+//      at android.os.Handler.dispatchMessage(Handler.java:105)
+//      at android.os.Looper.loop(Looper.java:164)
+//      at android.app.ActivityThread.main(ActivityThread.java:6541)
+//      at java.lang.reflect.Method.invoke(Native Method)
+//      at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+//      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+// Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference
+//      at org.quantumbadger.redreader.common.General.recreateActivityNoAnimation(General.java:633)
+//      at org.quantumbadger.redreader.activities.RefreshableActivity.doRefreshNow(RefreshableActivity.java:89)
+//      at org.quantumbadger.redreader.activities.RefreshableActivity.onResume(RefreshableActivity.java:79)
+//      at android.app.Instrumentation.callActivityOnResume(Instrumentation.java:1354)
+//      at android.app.Activity.performResume(Activity.java:7079)
+//      at android.app.ActivityThread.performResumeActivity(ActivityThread.java:3620)
+//      ... 8 more`
 
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584340206551
