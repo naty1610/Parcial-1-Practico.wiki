@@ -69,7 +69,29 @@ Ejecutar monkeys con la semilla: 1584042728022
 
 * **Mensaje de error:** 
 
-`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MoreCommentsListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference`
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.CommentListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.App
+CompatActivity.getIntent()' on a null object reference
+//      at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4205)
+//      at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:4237)
+//      at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:52)
+//      at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:176)
+//      at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:97)
+//      at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2016)
+//      at android.os.Handler.dispatchMessage(Handler.java:107)
+//      at android.os.Looper.loop(Looper.java:214)
+//      at android.app.ActivityThread.main(ActivityThread.java:7356)
+//      at java.lang.reflect.Method.invoke(Native Method)
+//      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+//      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+// Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference
+//      at org.quantumbadger.redreader.common.General.recreateActivityNoAnimation(General.java:633)
+//      at org.quantumbadger.redreader.activities.RefreshableActivity.doRefreshNow(RefreshableActivity.java:89)
+//      at org.quantumbadger.redreader.activities.RefreshableActivity.onResume(RefreshableActivity.java:79)
+//      at android.app.Instrumentation.callActivityOnResume(Instrumentation.java:1446)
+//      at android.app.Activity.performResume(Activity.java:7939)
+//      at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4195)
+//      ... 11 more
+`
 
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584065709848
