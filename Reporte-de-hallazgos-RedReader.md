@@ -156,5 +156,34 @@ Ejecutar monkeys con la semilla: 1584340206551
 
 * **Pasos para reproducirlo:**
 Ejecutar monkeys con la semilla: 1584379907760
+
+## Defecto # 9
+* **Evidencia**:
+[[imagenes/defectos/defecto_10.png]]
+
+* **Mensaje de error:** 
+
+`java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String org.quantumbadger.redreader.reddit.things.
+RedditSubreddit.getCanonicalName()' on a null object reference
+//      at org.quantumbadger.redreader.activities.PostListingActivity.onPin(PostListingActivity.java:330)
+//      at org.quantumbadger.redreader.activities.OptionsMenuUtility$16.onMenuItemClick(OptionsMenuUtility.java:416)
+//      at android.support.v7.view.menu.MenuItemImpl.invoke(MenuItemImpl.java:154)
+//      at android.support.v7.view.menu.MenuBuilder.performItemAction(MenuBuilder.java:991)
+//      at android.support.v7.view.menu.MenuPopup.onItemClick(MenuPopup.java:128)
+//      at android.widget.AdapterView.performItemClick(AdapterView.java:330)
+//      at android.widget.AbsListView.performItemClick(AbsListView.java:1190)
+//      at android.widget.AbsListView$PerformClick.run(AbsListView.java:3198)
+//      at android.widget.AbsListView$3.run(AbsListView.java:4116)
+//      at android.os.Handler.handleCallback(Handler.java:883)
+//      at android.os.Handler.dispatchMessage(Handler.java:100)
+//      at android.os.Looper.loop(Looper.java:214)
+//      at android.app.ActivityThread.main(ActivityThread.java:7356)
+//      at java.lang.reflect.Method.invoke(Native Method)
+//      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+//      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+`
+
+* **Pasos para reproducirlo:**
+Ejecutar monkeys con la semilla: 1584484524209
 # Defectos encontrados con la aplicación desanclada
 En este modo el monkey puede hacer acciones como quitar/poner el wifi)
