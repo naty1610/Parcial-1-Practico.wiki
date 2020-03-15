@@ -58,6 +58,10 @@ Dado que la aplicación es de tipo Android y se cuenta con el archivo .apk tanto
 
 ![Android Studio](https://github.com/naty1610/Parcial-1-Practico/wiki/imagenes/herramientas/android_studio.png)
 
+Para ejecutar la aplicación se usarán dos emuladores Android con las siguientes referencias:
+1. Pixel 2 API 29
+1. Nexus 5 API 29
+
 # Objetivos del proceso de pruebas.
 Dado que el objetivo de la actividad es encontrar defectos inyectados en una versión de la aplicación, el enfoque de las pruebas será funcional y en detección de defectos.
 
