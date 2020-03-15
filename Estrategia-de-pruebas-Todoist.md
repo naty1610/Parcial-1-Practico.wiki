@@ -46,12 +46,16 @@ Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes ca
 * Cypress
 
 # Objetivos del proceso de pruebas.
-Se espera que haga una suite de pruebas que sirva para ser usada en un proceso de regresión.
+Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
+Se realizarán pruebas exploratorias con el fin de encontrar las características cores de Todoist.
 Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda Todoist. 
 Se realizarán pruebas E2E con Cypress
 
 # Funcionalidades a probar
 Para la aplicación web Todoist se identifican los siguientes grupos de características que deben ser probados:
 ### 1. Cuenta Usuario:
+
+# Niveles y tipos de pruebas
+Como lo mencionamos anteriormente se realizarán pruebas de sistema de tipo E2E usando la herramienta cypress.
 
 
