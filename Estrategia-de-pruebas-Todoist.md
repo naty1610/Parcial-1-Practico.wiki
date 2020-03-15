@@ -61,6 +61,8 @@ Para la aplicación web Todoist se identifican los siguientes grupos de caracter
 
 * Logout
 
+[[imagenes/todoist/logout.jpg]]
+
 * Registro
 
 [[imagenes/todoist/register.jpg]]
@@ -76,7 +78,11 @@ Para la aplicación web Todoist se identifican los siguientes grupos de caracter
 
 * Editar una tarea
 
+[[imagenes/todoist/edit_task.jpg]]
+
 * Colocar una tarea en estado Done
+
+[[imagenes/todoist/done_task.jpg]]
 
 ### 3. Proyectos:
 * Crear un proyecto
@@ -84,6 +90,8 @@ Para la aplicación web Todoist se identifican los siguientes grupos de caracter
 [[imagenes/todoist/add_project.jpg]]
 
 * Ordenar tareas en un proyecto
+
+[[imagenes/todoist/sort_task.jpg]]
 
 ### 4. Inbox:
 
