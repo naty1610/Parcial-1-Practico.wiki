@@ -41,6 +41,13 @@ Al escoger la opción "Página principal" en la página principal, esta lleva a 
 
 Al escoger la opción "Todos los subreddits" en la página principal, esta lleva a la vista de "Página principal" en vez de llevar a la página de "Todos los subreddits" como sí sucede en la aplicación original.
 
+## Diferencia # 5
+* **Evidencia**:
+
+[[imagenes/defectos/diferencia_05.png]]
+
+Al ingresar a la opción de "Temas" del botón de configuraciones (3 puntos en la esquina superior derecha) se muestra el menú para agregar cuentas en vez del menú para modificar los temas.
+
 # Defectos encontrados con pruebas exploratorias y análisis estático
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk (la forma como se analizó el código se explica en mejor detalle en el [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas#1-comparar-los-dos-archivos-apk)).
 ## Defecto # 1
