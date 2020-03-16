@@ -217,7 +217,7 @@ Ejecutar monkeys con la semilla: 1584065709848
 
 ## Defecto # 6
 * **Evidencia**:
-[[imagenes/defectos/defecto_07.png]]
+[[imagenes/defectos/defecto_11.png]]
 
 * **Mensaje de error:** 
 
