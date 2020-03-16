@@ -46,7 +46,15 @@ Al escoger la opción "Todos los subreddits" en la página principal, esta lleva
 
 [[imagenes/defectos/diferencia_05.png]]
 
-Al ingresar a la opción de "Temas" del botón de configuraciones (3 puntos en la esquina superior derecha) se muestra el menú para agregar cuentas en vez del menú para modificar los temas.
+Al ingresar a la opción de "Temas" del botón de configuraciones (3 puntos en la esquina superior derecha) se muestra el menú para agregar cuentas en vez del menú para modificar los temas como sí sucede en la aplicación original.
+
+
+## Diferencia # 6
+* **Evidencia**:
+
+[[imagenes/defectos/diferencia_06.png]]
+
+Al ingresar a la opción de "Cuentas" del botón de configuraciones (3 puntos en la esquina superior derecha) no se muestra ninguna opción y tampoco se genera alguna excepción, en la aplicación original permite escoger o agregar una cuenta.
 
 # Defectos encontrados con pruebas exploratorias y análisis estático
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk (la forma como se analizó el código se explica en mejor detalle en el [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas#1-comparar-los-dos-archivos-apk)).
@@ -72,6 +80,10 @@ etc...
 1. Ingresar a preferencias
 1. Ingresar a la opción Acerca de
 1. Ingresar a Novedades
+
+Sobre a vantana "Acerca de" puede observarse además del error, una diferencia visual con la aplicación original en el orden de los botones:
+
+[[imagenes/herramientas/apk_analizer_03.png]]
 
 # Defectos encontrados usando monkeys con la aplicación anclada
 * **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa la secuencia de comandos:
@@ -156,8 +168,20 @@ Ejecutar monkeys con la semilla: 1584051903160
 `java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.PostListingActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.a
 pp.AppCompatActivity.getIntent()`
 
-* **Pasos para reproducirlo:**
+* **Pasos para reproducirlo con monkeys:**
+
 Ejecutar monkeys con la semilla: 1584042728022
+
+* **Pasos para reproducirlo manualmente:**
+1. Ingresar al settings de la aplicación desde la ventana principal (botón de 3 puntos)
+1. Ingresar a preferencias
+1. Ingresar a apariencia
+1. Ingresar a color de la barra de navegación
+1. Seleccionar cualquier opción
+1. Regresar a la ventana anterior
+
+En este punto la aplicación falla y arroja la excepción reportada por el monkey
+
 ## Defecto # 5
 * **Evidencia**:
 [[imagenes/defectos/defecto_06.png]]
