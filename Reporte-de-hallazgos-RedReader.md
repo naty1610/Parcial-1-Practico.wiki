@@ -81,6 +81,10 @@ etc...
 1. Ingresar a la opción Acerca de
 1. Ingresar a Novedades
 
+Sobre a vantana "Acerca de" puede observarse además del error, una diferencia visual con la aplicación original en el orden de los botones:
+
+[[imagenes/herramientas/apk_analizer_03.png]]
+
 # Defectos encontrados usando monkeys con la aplicación anclada
 * **Método**: ejecución de monkeys previamente habiendo desinstalado la aplicación y vuelto a instalarla para asegurar que el estado siempre es el mismo. Además de tener la aplicación anclada. Se usa la secuencia de comandos:
 
