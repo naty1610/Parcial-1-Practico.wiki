@@ -15,20 +15,11 @@ Se pueden observar grandes diferencias de tamaño en los archivos
 * resources.arsc
 * res/xml/prefs_about.xml
 
+Sobre estas ventanas vamos a realizar pruebas exploratorias para analizar diferencias
+
 [[imagenes/herramientas/apk_analizer_02.png]]
 
-Primero analizamos la pantalla de preferencias/about que tiene una diferencia de tamaño de 44 Bytes y al abrirla encontramos lo siguiente:
-Parecieran ser iguales salvo por el orden de los botones "License" y "Novedades":
-
-[[imagenes/herramientas/apk_analizer_03.png]]
-
-Pero al presionar clic sobre los botones, nos pudimos dar cuenta que en la versión modificada el botón "Novedades" arroja una excepción:
-
-[[imagenes/herramientas/apk_analizer_04.png]]
-
-Este es el primer defecto encontrado analizando y comparando de manera estática los dos archivos .apk
-
-De los demás archivos que estaban diferentes, pudimos observar lo siguiente:
+De los archivos que estaban diferentes, pudimos observar lo siguiente:
 
 [[imagenes/herramientas/apk_analizer_05.png]]
 
