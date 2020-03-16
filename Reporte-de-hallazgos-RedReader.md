@@ -36,6 +36,7 @@ Al escoger la opción "Página principal" en la página principal, esta lleva a 
 
 ## Diferencia # 4
 * **Evidencia**:
+
 [[imagenes/defectos/diferencia_04.png]]
 
 Al escoger la opción "Todos los subreddits" en la página principal, esta lleva a la vista de "Página principal" en vez de llevar a la página de "Todos los subreddits" como sí sucede en la aplicación original.
