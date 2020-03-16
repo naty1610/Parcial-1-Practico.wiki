@@ -12,7 +12,7 @@ Como se observa en las anteriores imágenes, al ingresar a la aplicación nos ap
 
 > You are not currently logged in. You can access the account list by selecting **MISO4208** from the menu.
 
-Es evidente que MISO4208 no pertenece al mensaje original de la aplicación.
+El mensaje que se observa es diferente del mensaje en la aplicación original.
 
 ## Diferencia # 2
 * **Evidencia**:
@@ -25,7 +25,7 @@ Como se observa en las anteriores imágenes, al mantener presionado cualquiera d
 
 > View in MISO4208 Browser
 
-Es evidente que MISO4208 no pertenece al mensaje original de la aplicación.
+El mensaje que se observa es diferente del mensaje en la aplicación original.
 
 ## Diferencia # 3
 * **Evidencia**:
