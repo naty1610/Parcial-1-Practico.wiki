@@ -32,7 +32,13 @@ Es evidente que MISO4208 no pertenece al mensaje original de la aplicación.
 
 [[imagenes/defectos/diferencia_03.png]]
 
-Al escoger la opción "Front Page" en la página principal, esta lleva a la vista de All Subreddits en vez de llevar a la página de Front Page como si sucede en la aplicación original.
+Al escoger la opción "Página principal" en la página principal, esta lleva a la vista de "Todos los subreddits" en vez de llevar a la página de "Página principal" como sí sucede en la aplicación original.
+
+## Diferencia # 4
+* **Evidencia**:
+[[imagenes/defectos/diferencia_04.png]]
+
+Al escoger la opción "Todos los subreddits" en la página principal, esta lleva a la vista de "Página principal" en vez de llevar a la página de "Todos los subreddits" como sí sucede en la aplicación original.
 
 # Defectos encontrados con pruebas exploratorias y análisis estático
 * **Método**: análisis estático de código que permitió determinar que en la vista de preferencias y novedades había una diferencia entre las dos versiones del apk (la forma como se analizó el código se explica en mejor detalle en el [plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas#1-comparar-los-dos-archivos-apk)).
