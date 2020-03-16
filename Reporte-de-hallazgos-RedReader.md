@@ -221,10 +221,30 @@ Ejecutar monkeys con la semilla: 1584065709848
 
 * **Mensaje de error:** 
 
-`java.lang.SecurityException: Injecting to another application requires INJECT_EVENTS permission`
+
+`java.lang.RuntimeException: Unable to resume activity {org.quantumbadger.redreader/org.quantumbadger.redreader.activities.MainActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.Intent android.support.v7.app.AppCompatActivity.getIntent()' on a null object reference
+        at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4205)
+        at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:4237)
+        at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:52)
+        at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:176)
+        at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:97)
+        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2016)
+        at android.os.Handler.dispatchMessage(Handler.java:107)
+        at android.os.Looper.loop(Looper.java:214)
+        at android.app.ActivityThread.main(ActivityThread.java:7356)
+        at java.lang.reflect.Method.invoke(Native Method)
+        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)`
+
 
 * **Pasos para reproducirlo:**
-Ejecutar monkeys con la semilla: 1584193443554
+1. Ingresar al settings (boton de 3 puntos)
+1. Ingresar a "preferencias"
+1. Ingresar a "apariencia"
+1. Ingresar a "Tema"
+1. Seleccionar cualquier tema
+1. Clic en el botón de atrás
+
 
 ## Defecto # 7
 * **Evidencia**:
