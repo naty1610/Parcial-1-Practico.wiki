@@ -165,6 +165,7 @@ Ejecutar monkeys con la semilla: 1584051903160
 pp.AppCompatActivity.getIntent()`
 
 * **Pasos para reproducirlo con monkeys:**
+
 Ejecutar monkeys con la semilla: 1584042728022
 
 * **Pasos para reproducirlo manualmente:**
@@ -174,6 +175,7 @@ Ejecutar monkeys con la semilla: 1584042728022
 1. Ingresar a color de la barra de navegación
 1. Seleccionar cualquier opción
 1. Regresar a la ventana anterior
+
 En este punto la aplicación falla y arroja la excepción reportada por el monkey
 
 ## Defecto # 5
