@@ -13,9 +13,11 @@ Todoist realiza un seguimiento de todas las tareas, proyectos y objetivos en un 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 1                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+|Pruebas exploratorias de la aplicación para entender funcionamiento |0.5
+| Seleccionar características "core" que serán probadas                                      | 0.5                        |
+| Desarrollo de los escenarios de pruebas en Cypress                        | 6                        
+| Documentación en la wiki de las características "core" que serán probadas|1
+|**Total** | **8**
 
 
 ## Infraestructura disponible
@@ -44,12 +46,13 @@ Para las pruebas de esta aplicación se cuenta con dos PCs con las siguientes ca
 
 ## Posibles herramientas a usar
 * Cypress
+* Google Chrome versión 80
 
 # Objetivos del proceso de pruebas.
-Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
-Se realizarán pruebas exploratorias con el fin de encontrar las características cores de Todoist.
-Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda Todoist. 
-Se realizarán pruebas E2E con Cypress
+* Se espera hacer una suite de pruebas que sirva para ser usada en un proceso de regresión.
+* Se realizarán pruebas exploratorias con el fin de encontrar las características cores de Todoist.
+* Se realizarán pruebas funcionales con el fin de probar las diferentes características que nos brinda Todoist. 
+* Se realizarán pruebas E2E con Cypress
 
 # Funcionalidades a probar
 Para la aplicación web Todoist se identifican los siguientes grupos de características que deben ser probados:

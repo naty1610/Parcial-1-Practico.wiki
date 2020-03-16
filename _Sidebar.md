@@ -3,3 +3,5 @@
     * [Plan de pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas)
     * [Reporte de hallazgos](https://github.com/naty1610/Parcial-1-Practico/wiki/Reporte-de-hallazgos-RedReader)
 2. [Estrategia de pruebas Todoist](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-de-pruebas-Todoist)
+    * [Plan de Pruebas](https://github.com/naty1610/Parcial-1-Practico/wiki/Estrategia-t%C3%A9cnica-de-pruebas-Todoist) 
+    * [Reporte Todoist](https://github.com/naty1610/Parcial-1-Practico/wiki/Reporte-Todoist)
